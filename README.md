@@ -3,10 +3,11 @@ You can type or paste a sentence to compare how four tokenisers count it. Click 
 You can also pick an example in English, Dutch, Turkish, Spanish or Arabic.
 
 ### Run it on Windows
-1. Download [Token_Explorer_V1.py](./ Token_Explorer_V1.py) 
+1. Download [Token_Explorer_V1.py](Token_Explorer_V1.py) 
 2. Install the relevant libraries if not already installed:
 
      py -3.12 -m pip install tiktoken==0.12.0 sentencepiece==0.2.1
+   
 4. The app can then be run using
 
      py -3.12 Token_Explorer_V1.py
